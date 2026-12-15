@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Secrets
+.env
+*.key
+
+# Raw source documents (keep only the cleaned text in domain_corpus/)
+raw_pdfs/
+*.pdf
+
+# Model files
+*.safetensors
+*.bin
+*.pt
+*.gguf
+adapters/
+checkpoints/
+outputs/
+wandb/
+
+# OS
+.DS_Store
