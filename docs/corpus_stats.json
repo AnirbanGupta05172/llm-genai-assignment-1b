@@ -1,0 +1,139 @@
+{
+  "stages": [
+    [
+      "0. Extracted (raw)",
+      {
+        "pdfs": 6,
+        "txt_files": 6,
+        "pages": 561,
+        "words": 175881
+      },
+      {}
+    ],
+    [
+      "1. After normalise (headers, TOC, footnotes, annex forms)",
+      {
+        "pdfs": 6,
+        "txt_files": 6,
+        "pages": 514,
+        "words": 164706
+      },
+      {
+        "IRDAIInsuranceAndFraud": {
+          "toc_pages_removed": 0,
+          "annex_pages_removed": 0,
+          "annex_starts_at_page": null
+        },
+        "RBI-CommercialBanks_CreditFacilities": {
+          "toc_pages_removed": 5,
+          "annex_pages_removed": 5,
+          "annex_starts_at_page": 149
+        },
+        "RBICommercialBanks-BusinessConduct": {
+          "toc_pages_removed": 2,
+          "annex_pages_removed": 33,
+          "annex_starts_at_page": 129
+        },
+        "RBICommercialBanks-KYC": {
+          "toc_pages_removed": 2,
+          "annex_pages_removed": 0,
+          "annex_starts_at_page": null
+        },
+        "SEBIFPI": {
+          "toc_pages_removed": 0,
+          "annex_pages_removed": 0,
+          "annex_starts_at_page": null
+        },
+        "SEBIMutualFunds2026": {
+          "toc_pages_removed": 0,
+          "annex_pages_removed": 0,
+          "annex_starts_at_page": null
+        }
+      }
+    ],
+    [
+      "2. After length filter",
+      {
+        "pdfs": 6,
+        "txt_files": 6,
+        "pages": 507,
+        "words": 164491
+      },
+      {
+        "pages_dropped": 7,
+        "docs_dropped": []
+      }
+    ],
+    [
+      "3. After deduplication",
+      {
+        "pdfs": 6,
+        "txt_files": 6,
+        "pages": 506,
+        "words": 164392
+      },
+      {
+        "exact_pages_removed": 0,
+        "near_pages_removed": 1,
+        "examples": [
+          "RBICommercialBanks-KYC p99 ~ RBICommercialBanks-KYC p86 (near)"
+        ]
+      }
+    ],
+    [
+      "4. After language filter (English only)",
+      {
+        "pdfs": 6,
+        "txt_files": 6,
+        "pages": 494,
+        "words": 160924
+      },
+      {
+        "pages_dropped_per_doc": {
+          "IRDAIInsuranceAndFraud": 10,
+          "RBI-CommercialBanks_CreditFacilities": 2,
+          "RBICommercialBanks-BusinessConduct": 0,
+          "RBICommercialBanks-KYC": 0,
+          "SEBIFPI": 0,
+          "SEBIMutualFunds2026": 0
+        }
+      }
+    ],
+    [
+      "5. After tidy (stray Devanagari lines)",
+      {
+        "pdfs": 6,
+        "txt_files": 6,
+        "pages": 494,
+        "words": 160907
+      },
+      {}
+    ]
+  ],
+  "files": {
+    "IRDAIInsuranceAndFraud": {
+      "pages": 9,
+      "words": 2111
+    },
+    "RBI-CommercialBanks_CreditFacilities": {
+      "pages": 138,
+      "words": 42670
+    },
+    "RBICommercialBanks-BusinessConduct": {
+      "pages": 125,
+      "words": 40278
+    },
+    "RBICommercialBanks-KYC": {
+      "pages": 98,
+      "words": 31609
+    },
+    "SEBIFPI": {
+      "pages": 37,
+      "words": 13194
+    },
+    "SEBIMutualFunds2026": {
+      "pages": 87,
+      "words": 31045
+    }
+  }
+}
