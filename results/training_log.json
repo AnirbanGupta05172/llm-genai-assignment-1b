@@ -1,0 +1,23 @@
+{
+  "A_low": {
+    "train_runtime_sec": 13.7,
+    "train_loss_final": 3.3956116570366754,
+    "trainable_params": 1089536,
+    "repo_adapter_dir": "adapters/A_low",
+    "scratch_dir": "/home/jovyan/data/lab-work/adapters/A_low"
+  },
+  "B_balanced": {
+    "train_runtime_sec": 12.4,
+    "train_loss_final": 3.206389957004123,
+    "trainable_params": 2179072,
+    "repo_adapter_dir": "adapters/B_balanced",
+    "scratch_dir": "/home/jovyan/data/lab-work/adapters/B_balanced"
+  },
+  "C_high": {
+    "train_runtime_sec": 13.4,
+    "train_loss_final": 2.904802401860555,
+    "trainable_params": 7110656,
+    "repo_adapter_dir": "adapters/C_high",
+    "scratch_dir": "/home/jovyan/data/lab-work/adapters/C_high"
+  }
+}
