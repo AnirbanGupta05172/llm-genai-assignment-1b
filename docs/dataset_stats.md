@@ -1,8 +1,8 @@
 # Instruction dataset statistics
 
 - Pairs: 64; train 51, eval 13 (random split, seed 42)
-- Answer length: min 30, mean 39.5, max 52 words
-- Approx. words per example (question + answer): 53
+- Answer length: min 30, mean 40.7, max 54 words
+- Approx. words per example (question + answer): 54
 - Most common instruction opening: 'what must a' (8% of rows; limit 20%)
 - Longest verbatim copied run in any answer: 9 words (limit < 10)
 
