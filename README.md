@@ -2,6 +2,16 @@
 
 End-to-end production LLM pipeline for **Variant V3 (Indian Regulatory Compliance Q&A)** covering RBI, SEBI, and IRDAI guidelines.
 
+## Team Members & Ownership (Group 34)
+
+| Role | Name | BITS ID | Assigned Scope & Deliverables |
+| :--- | :--- | :--- | :--- |
+| **Member 1** | JOHN SAMUEL M | `2025aa05173` | **Part A:** Variant V3 selection, PDF extraction & cleaning (`domain_corpus/*.txt`), corpus stats, `bfloat16` baseline evaluation |
+| **Member 2** | VANGAPANDU CHARAN KUMAR
+ | `2025aa05186` | **Part B1:** Instruction dataset engineering (`instruction_dataset.jsonl`), quality filters, 80/20 seeded split, manual spot-check |
+| **Member 3** | Anirban Gupta | `2025AA05172` | **Part B2 & B3:** 4-bit NF4 QLoRA training (`A_low`, `B_balanced`, `C_high`), hyperparameter logs, baseline vs. adapter evaluation |
+| **Member 4** | Surendar S | `2025AA05428` | **Part C & Final Assembly:** Decoding strategies, speculative decoding, 4-bit quantization & T4 cost modeling, notebook merge & HTML export |
+
 ## Model & Hardware Setup
 - **Base Model & Tokenizer:** `Qwen/Qwen2.5-1.5B-Instruct` (single tokenizer family across all stages)
 - **Draft Model (Speculative Decoding):** `Qwen/Qwen2.5-0.5B-Instruct`
