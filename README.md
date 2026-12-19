@@ -1,8 +1,8 @@
-# Assignment 1B: Domain LLM Adaptation and Production Optimization (Group 34)
+# Assignment 1B: Domain LLM Adaptation and Production Optimization (Group 95)
 
 End-to-end production LLM pipeline for **Variant V3 (Indian Regulatory Compliance Q&A)** covering RBI, SEBI, and IRDAI guidelines.
 
-## Team Members & Ownership (Group 34)
+## Team Members & Ownership (Group 95)
 
 | Role | Name | BITS ID | Assigned Scope & Deliverables |
 | :--- | :--- | :--- | :--- |
