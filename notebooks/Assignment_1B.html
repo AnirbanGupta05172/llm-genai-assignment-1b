@@ -7511,7 +7511,7 @@ a.anchor-link {
 <!-- End of mermaid configuration --></head>
 <body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light">
 <main>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=f289e4e1">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=1b21d4b3">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -7519,6 +7519,19 @@ a.anchor-link {
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <hr/>
 <h1 id="Section-from-01_part_A_and_B1.ipynb">Section from <code>01_part_A_and_B1.ipynb</code><a class="anchor-link" href="#Section-from-01_part_A_and_B1.ipynb">¶</a></h1>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=f6006cd9">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<blockquote>
+<p><strong>Hardware &amp; Precision Note:</strong> Parts A and C were benchmarked on an NVIDIA Tesla T4 GPU (15 GB VRAM, ₹3.50/hr), using <code>torch.float16</code> in Part C to avoid Turing-architecture <code>bfloat16</code> emulation overhead. Part B (QLoRA fine-tuning) was executed on Kubeflow using <code>bfloat16</code> compute dtype. Across all stages, the base model (<code>Qwen/Qwen2.5-1.5B-Instruct</code>), draft model (<code>Qwen/Qwen2.5-0.5B-Instruct</code>), tokenizer, and evaluation prompt set (<code>results/prompts.json</code>) were kept strictly identical.</p>
+</blockquote>
 </div>
 </div>
 </div>
@@ -8359,7 +8372,7 @@ A: Category I is for government-related bodies, pension and university funds and
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=aa40e691">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=463dabf9">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9405,7 +9418,7 @@ Member 4 reuses <code>BASE_MODEL</code>, <code>DRAFT_MODEL</code>, <code>load_ba
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=b939a952">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=44517bb4">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10211,6 +10224,29 @@ fp16/bf16 baseline (Part A)            2.89    24.37      39.89
 </tbody>
 </table>
 <h4 id="Deployment-Recommendation">Deployment Recommendation<a class="anchor-link" href="#Deployment-Recommendation">¶</a></h4><p>For production deployment of <code>Qwen2.5-1.5B-Instruct</code> on a Tesla T4 GPU, we recommend deploying the <strong>unquantized FP16 baseline with Greedy decoding</strong>. Because the <code>1.5B</code> model requires only <strong>2.89 GB</strong> of VRAM—well within the T4's 15 GB capacity—4-bit NF4 quantization saves just <code>0.80 GB</code> of memory while introducing <code>bitsandbytes</code> dequantization overhead that cuts throughput by ~39% (<code>14.94 tok/s</code>) and raises serving costs from <strong>₹39.89</strong> to <strong>₹65.06 per 1M tokens</strong>. Speculative decoding further degrades latency (<code>12.01 tok/s</code>) for a model of this size, making the standard FP16 baseline both the fastest and most cost-effective production choice.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=068d27c3">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="Appendix:-Final-10-Domain-Evaluation-Prompts-(results/prompts.json)">Appendix: Final 10 Domain Evaluation Prompts (<code>results/prompts.json</code>)<a class="anchor-link" href="#Appendix:-Final-10-Domain-Evaluation-Prompts-(results/prompts.json)">¶</a></h3><p>Prompts 1–3 were used for the Part A baseline, Part B3 adapter comparison, and Part C1 decoding strategy evaluation. All 10 prompts (covering RBI KYC, RBI Credit Facilities, RBI Business Conduct, SEBI Mutual Funds, SEBI FPI, and IRDAI Fraud Monitoring) were used for the Part C2 speculative decoding and Part C3 4-bit quantization production benchmarks:</p>
+<ol>
+<li><strong>Prompt 1 (RBI KYC — Baseline / B3 / C1 / C2 / C3):</strong> What limits apply to a small account opened with relaxed KYC under RBI directions?</li>
+<li><strong>Prompt 2 (SEBI FPI — Baseline / B3 / C1 / C2 / C3):</strong> What is the limit on a single foreign portfolio investor's holding in one Indian company under SEBI regulations?</li>
+<li><strong>Prompt 3 (IRDAI Fraud — Baseline / B3 / C1 / C2 / C3):</strong> Into which categories must insurers classify frauds under the IRDAI fraud monitoring guidelines?</li>
+<li><strong>Prompt 4 (RBI KYC — C2 / C3):</strong> What documents must a bank collect to open an account for a sole proprietary firm under RBI KYC norms?</li>
+<li><strong>Prompt 5 (RBI KYC — C2 / C3):</strong> How often must a bank update KYC for high-risk, medium-risk and low-risk customers?</li>
+<li><strong>Prompt 6 (RBI Credit Facilities — C2 / C3):</strong> What is the maximum default loss guarantee cover a bank can accept in a digital lending arrangement?</li>
+<li><strong>Prompt 7 (SEBI Mutual Funds — C2 / C3):</strong> What is the exit load ceiling for an open-ended mutual fund scheme under SEBI regulations?</li>
+<li><strong>Prompt 8 (RBI Business Conduct — C2 / C3):</strong> When does a savings account become inoperative under RBI directions, and what must the bank do before that?</li>
+<li><strong>Prompt 9 (SEBI Mutual Funds — C2 / C3):</strong> What interest must an asset management company pay if redemption proceeds are delayed?</li>
+<li><strong>Prompt 10 (SEBI FPI — C2 / C3):</strong> What are the categories of foreign portfolio investors under SEBI regulations?</li>
+</ol>
 </div>
 </div>
 </div>
